@@ -1,0 +1,33 @@
+﻿# Arquivos de usuário e configurações do Visual Studio
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Arquivos de compilação
+*.out
+*.pdb
+*.exe
+*.dll
+*.obj
+*.aps
+*.ncb
+*.bak
+/.vs/
+bin/
+obj/
+Debug/
+Release/
+
+# Arquivos de sistema e cache
+_ReSharper.*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+Thumbs.db
+[Bb]in
+[Oo]bj
+[Dd]ebug
+[Rr]elease
+
+# Arquivo com a chave de licença da Syncfusion
+syncfusion-license.txt
